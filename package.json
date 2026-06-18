@@ -1,0 +1,35 @@
+{
+  "name": "solo-founder-dual-experience-starter",
+  "version": "1.0.0",
+  "private": false,
+  "description": "An open-source Next.js website starter for solo founders, startup studios, and small teams that need a polished dual-mode web presence fast.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run typecheck && npm run build",
+    "audit:privacy": "rg -n -i \"real-name|real-email|real-phone|private-brand|private-domain|production-secret\" src README.md README.zh-CN.md DESIGN_NOTES.md CONTRIBUTING.md || true"
+  },
+  "dependencies": {
+    "lucide-react": "^1.6.0",
+    "next": "16.2.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "overrides": {
+    "postcss": "8.5.15"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.9",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
