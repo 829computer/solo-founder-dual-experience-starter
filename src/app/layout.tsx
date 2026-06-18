@@ -25,9 +25,9 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  title: "Solo Founder Dual Experience Starter",
+  title: "Solo Founder Starter / Official Homepage",
   description:
-    "An open-source Next.js starter for solo founders and small startup teams that need a polished, reusable website quickly.",
+    "An open-source Next.js official homepage starter for solo founders and small startup teams that need a polished, reusable website quickly.",
 };
 
 export default function RootLayout({

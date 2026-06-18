@@ -21,7 +21,7 @@ export default function HomePage() {
           <p className="eyebrow">Open-source startup website starter</p>
           <h1>{brand.name}</h1>
           <p>
-            A polished dual-mode website starter for solo founders, indie builders, and small startup teams
+            A polished official homepage starter for solo founders, indie builders, and small startup teams
             who need a serious web presence without spending days wrestling with a generic paid template.
           </p>
           <div className="hero-actions">
@@ -79,10 +79,10 @@ export default function HomePage() {
       <section className="privacy-band">
         <ShieldCheck size={22} aria-hidden="true" />
         <div>
-          <h2>Sanitized by design</h2>
+          <h2>Fork it, rename it, ship it</h2>
           <p>
-            The demo uses fictional names, placeholder contacts, generated interface copy, and a generic
-            audit script so the starter can be shared publicly without leaking private company details.
+            A one-person company can start with a credible front door: a clear offer, a thoughtful
+            resource hub, and enough structure to look serious before the team gets big.
           </p>
         </div>
         <Code2 size={22} aria-hidden="true" />

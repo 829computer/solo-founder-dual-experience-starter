@@ -1,8 +1,8 @@
 {
-  "name": "solo-founder-dual-experience-starter",
+  "name": "solo-founder-starter-official-homepage",
   "version": "1.0.0",
   "private": false,
-  "description": "An open-source Next.js website starter for solo founders, startup studios, and small teams that need a polished dual-mode web presence fast.",
+  "description": "An open-source Next.js official homepage starter for solo founders, startup studios, and small teams that need a polished web presence fast.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

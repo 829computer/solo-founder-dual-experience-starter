@@ -39,7 +39,7 @@ export const brand = {
   email: "hello@example.org",
   location: "Independent Startup Studio",
   description:
-    "A fictional solo-founder studio used to demonstrate a polished, reusable startup website starter.",
+    "A demo solo-founder studio used to demonstrate a polished, reusable startup website starter.",
 };
 
 export const navItems = [
@@ -108,7 +108,7 @@ export const modernWork: WorkItem[] = [
     title: "Northline Dataset",
     category: "Research",
     description:
-      "A fictional data product presented through dense but readable cards, metrics, and release notes.",
+      "A demo data product presented through dense but readable cards, metrics, and release notes.",
     year: "2026",
   },
   {
@@ -125,7 +125,7 @@ export const archiveWork: WorkItem[] = [
     title: "Index of Urban Light",
     category: "Collection",
     description:
-      "A fictional archive entry showing how a calm visual language can support layered cultural metadata.",
+      "A demo archive entry showing how a calm visual language can support layered business metadata.",
     year: "Vol. 04",
   },
   {

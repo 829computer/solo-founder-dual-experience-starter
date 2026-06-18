@@ -37,20 +37,18 @@ This starter addresses those problems with a small, inspectable structure. Most 
 - Mobile filters should avoid inherited desktop spacing.
 - A serious business page can be persuasive without feeling like a generic marketing template.
 
-## Sanitization Model
+## Reuse Model
 
-All copy in this repository is fictional. The placeholder organization, contact address, products, collections, and internal labels are invented for this starter.
+The demo company, contact address, products, collections, and internal labels are ready-to-edit placeholders for this starter.
 
-If you adapt this repository from a private source project, run your own denylist scan before publishing. Search for:
+When adapting the starter, replace the demo content with your own public-facing business material:
 
-- real names
-- real contact details
-- real domains
-- customer or client names
-- internal project names
-- social platform handles
-- deployment IDs
-- analytics or environment values
+- company name
+- offer and proof points
+- contact method
+- resource cards
+- case notes or docs
+- metadata and page titles
 
 ## Extension Ideas
 

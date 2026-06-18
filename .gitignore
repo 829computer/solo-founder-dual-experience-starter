@@ -1,6 +1,7 @@
 node_modules
 .next
 .npm-cache
+.playwright-browsers
 .gh-829
 out
 dist

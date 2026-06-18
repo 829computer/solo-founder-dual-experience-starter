@@ -8,11 +8,11 @@ Contributions are welcome when they improve the template's clarity, accessibilit
 - accessibility improvements
 - documentation improvements
 - clearer component boundaries
-- examples that remain fictional and privacy-safe
+- examples that stay generic and reusable
 
 ## Content Rules
 
-Please keep examples fictional. Do not add real private contact details, private company names, customer names, secrets, analytics IDs, or production deployment metadata.
+Please keep examples generic and reusable. Avoid adding secrets, private customer names, analytics IDs, or production deployment metadata.
 
 ## Local Checks
 
